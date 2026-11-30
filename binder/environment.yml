@@ -11,8 +11,6 @@ dependencies:
   - biobb_model==5.3.0
   - biobb_gromacs==5.3.2
   - plotly
-  - jupyterlab=3.6
-  - nodejs=16
-  - ipywidgets=7
-  - nglview
-  - simpletraj
+  - molviewspec>=1.8
+  # AmberTools 26 breaks the binder build (mamba clean), see https://github.com/conda-forge/ambertools-feedstock/issues/193
+  - ambertools<26

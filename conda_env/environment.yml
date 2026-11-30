@@ -12,5 +12,4 @@ dependencies:
   - biobb_gromacs==5.3.2
   - jupyter
   - plotly
-  - nglview<=4.0
-  - simpletraj
+  - molviewspec>=1.8
