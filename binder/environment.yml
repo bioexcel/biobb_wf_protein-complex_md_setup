@@ -4,6 +4,8 @@ channels:
   - bioconda
   - nodefaults
 dependencies:
+  # repo2docker pins python=3.10 when none is given; biobb 5.4 needs >=3.11
+  - python=3.13
   - biobb_io==5.4.0
   - biobb_structure_utils==5.4.0
   - biobb_chemistry==5.4.1
